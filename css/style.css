@@ -1,0 +1,167 @@
+:root{--bg:#050914;--panel:#0a1426;--panel2:#0d1b32;--line:rgba(125,177,255,.18);--blue:#168bff;--cyan:#52d4ff;--white:#f5f8ff;--muted:#9aabc5;--max:1160px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    html{scroll-behavior:smooth;scroll-padding-top:90px}
+    body{font-family:"DM Sans",sans-serif;background:var(--bg);color:var(--white);line-height:1.6;overflow-x:hidden}
+    a{color:inherit;text-decoration:none}
+    button{font:inherit}
+    .container{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .top-glow{position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 78% 12%,rgba(0,104,255,.16),transparent 38%),radial-gradient(ellipse at 5% 55%,rgba(0,195,255,.08),transparent 34%)}
+    header{position:sticky;top:0;z-index:20;background:rgba(5,9,20,.82);backdrop-filter:blur(18px);border-bottom:1px solid rgba(150,190,255,.1)}
+    nav{height:76px;display:flex;align-items:center;justify-content:space-between}
+    .brand{display:flex;align-items:center;gap:11px;font-family:"Space Grotesk",sans-serif;font-weight:700;letter-spacing:.2px}
+    .brand-mark{width:39px;height:39px;border:2px solid var(--cyan);border-radius:12px;display:grid;place-items:center;color:var(--cyan);font-size:19px;box-shadow:0 0 22px #168bff38}
+    .brand small{display:block;color:var(--muted);font:500 10px "DM Sans";letter-spacing:2px}
+    .nav-links{display:flex;align-items:center;gap:31px;color:#c1cde0;font-size:13px}
+    .nav-links a{transition:.2s}.nav-links a:hover{color:var(--cyan)}
+    .nav-cta,.primary{background:linear-gradient(110deg,#0877ed,#19b9ee);color:white;padding:11px 19px;border-radius:9px;font-weight:700;font-size:13px;box-shadow:0 8px 28px #0877ed35}
+    .menu-btn{display:none;background:none;border:1px solid var(--line);color:white;border-radius:9px;padding:8px 11px}
+    .hero{min-height:590px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:45px;padding:70px 0 78px;position:relative}
+    .eyebrow{color:var(--cyan);font-size:12px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:18px}
+    h1,h2,h3{font-family:"Space Grotesk",sans-serif;line-height:1.08}
+    h1{font-size:clamp(42px,6vw,76px);letter-spacing:-3px;margin-bottom:18px}
+    h1 span,.gradient{background:linear-gradient(100deg,#168bff 10%,#62e0ff 90%);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .hero-sub{font-size:18px;color:#d5e0f1;margin-bottom:14px;font-weight:600}
+    .hero-copy{max-width:510px;color:var(--muted);font-size:15px;margin-bottom:29px}
+    .hero-actions{display:flex;gap:13px;align-items:center;flex-wrap:wrap}
+    .outline{border:1px solid rgba(82,212,255,.45);padding:10px 18px;border-radius:9px;color:#bdefff;font-size:13px;font-weight:600;transition:.25s}
+    .outline:hover{background:#168bff18;transform:translateY(-2px)}
+
+.hero-visual {
+    height: 420px;
+    position: relative;
+    border-radius: 26px;
+    overflow: hidden;
+    border: 1px solid #70bfff3d;
+    background:
+        radial-gradient(circle at 70% 30%, #0877ed35, transparent 55%),
+        linear-gradient(135deg, #0a2d5a, #07101e 70%);
+    box-shadow: 0 25px 70px #0008;
+}
+
+.hero-visual:before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: none;
+    opacity: 0;
+}
+
+.hero-visual:after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+        125deg,
+        transparent 35%,
+        rgba(0,117,255,.28)
+    );
+    pointer-events: none;
+}
+
+    .portrait{position:absolute;z-index:2;right:8%;bottom:0;height:92%;width:62%;object-fit:cover;object-position:center top;border-radius:140px 140px 0 0;filter:saturate(.82);mask-image:linear-gradient(to bottom,#000 72%,transparent 100%);mix-blend-mode:screen}
+    .code-chip{position:absolute;z-index:3;left:24px;top:26px;border:1px solid #69caff7a;background:#06142bd9;color:#78d9ff;border-radius:12px;padding:12px 15px;font:600 13px "Space Grotesk";box-shadow:0 0 30px #168bff30}
+    .visual-caption{position:absolute;z-index:3;left:25px;bottom:24px;font:600 12px "Space Grotesk";letter-spacing:2px;color:#e9f5ff}
+    .visual-caption span{display:block;color:#75cfff;font-size:10px;margin-top:5px}
+    section{padding:35px 0 58px}
+    .panel{background:linear-gradient(145deg,rgba(12,26,47,.96),rgba(6,14,28,.97));border:1px solid var(--line);border-radius:22px;padding:31px;box-shadow:0 18px 55px #0003}
+    .section-head{display:flex;align-items:end;justify-content:space-between;gap:20px;margin-bottom:27px}
+    .kicker{font-size:11px;color:var(--cyan);letter-spacing:2.5px;text-transform:uppercase;font-weight:700;margin-bottom:9px}
+    h2{font-size:clamp(25px,3vw,35px);letter-spacing:-1px}
+    .section-note{font-size:13px;color:var(--muted);max-width:360px}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:38px}
+    .service-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}
+    .service{padding:19px;border:1px solid var(--line);background:#071326;border-radius:14px;transition:.25s}
+    .service:hover,.project:hover{transform:translateY(-4px);border-color:#278de9}
+    .service-icon{width:38px;height:38px;border-radius:11px;display:grid;place-items:center;background:#0877ed20;color:var(--cyan);font-size:19px;margin-bottom:13px}
+    .service h3{font-size:15px;margin-bottom:7px}.service p{font-size:12px;color:var(--muted)}
+    .skill-list{display:grid;gap:17px}
+    .skill-top{display:flex;justify-content:space-between;font-size:13px;margin-bottom:7px}
+    .skill-top span:last-child{color:#a9dfff}
+    .track{height:7px;background:#24354d;border-radius:20px;overflow:hidden}
+    .fill{height:100%;width:0;background:linear-gradient(90deg,#0877ed,#50d9ff);border-radius:20px;transition:width 1.2s ease}
+    .tech-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+    .tech{padding:17px 8px;text-align:center;background:#071326;border:1px solid var(--line);border-radius:13px;color:#dce9fb;font-size:12px}
+    .tech b{display:block;color:var(--cyan);font:700 22px "Space Grotesk";margin-bottom:7px}
+    .project-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .project{border:1px solid var(--line);background:#071326;border-radius:15px;overflow:hidden;transition:.25s}
+    .project-art{height:140px;display:grid;place-items:center;background:radial-gradient(circle at 70% 20%,#167fe55c,transparent 45%),linear-gradient(135deg,#102c50,#07101e);font:700 34px "Space Grotesk";color:#8edfff}
+    .project-body{padding:18px}.project-body h3{font-size:16px;margin-bottom:7px}.project-body p{font-size:12px;color:var(--muted);margin-bottom:13px}
+    .tags{display:flex;gap:7px;flex-wrap:wrap}.tags span{font-size:10px;color:#9edfff;background:#168bff18;border:1px solid #168bff35;border-radius:20px;padding:4px 8px}
+    .contact-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:35px}
+    .contact-list{display:grid;gap:14px;margin-top:22px}.contact-item{display:flex;gap:12px;align-items:center;color:#c7d5e9;font-size:13px}.contact-item b{width:34px;height:34px;display:grid;place-items:center;border-radius:10px;background:#168bff20;color:var(--cyan)}
+    form{display:grid;gap:12px}input,textarea{width:100%;background:#050d1b;border:1px solid var(--line);border-radius:10px;padding:13px 14px;color:white;font:13px "DM Sans";outline:none}input:focus,textarea:focus{border-color:#168bff}textarea{min-height:115px;resize:vertical}
+    form button{border:0;cursor:pointer;justify-self:start}
+    footer{border-top:1px solid var(--line);padding:23px 0;color:#8193ad;font-size:12px}
+    .footer-inner{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    .reveal{opacity:0;transform:translateY(20px);transition:opacity .7s,transform .7s}.reveal.visible{opacity:1;transform:none}
+    @media(max-width:850px){.hero{grid-template-columns:1fr;gap:32px;padding-top:55px}.hero-visual{height:390px}.about-grid{grid-template-columns:1fr}.service-grid{grid-template-columns:repeat(2,1fr)}.project-grid{grid-template-columns:repeat(2,1fr)}.contact-grid{grid-template-columns:1fr}.tech-grid{grid-template-columns:repeat(3,1fr)}}
+    @media(max-width:600px){.container{width:min(100% - 30px,var(--max))}nav{height:67px}.menu-btn{display:block}.nav-links{display:none;position:absolute;top:67px;left:0;right:0;padding:20px 25px 24px;background:#07101f;border-bottom:1px solid var(--line);flex-direction:column;align-items:flex-start;gap:18px}.nav-links.open{display:flex}.nav-cta{display:inline-block}.hero{padding:48px 0 52px;min-height:0}h1{font-size:49px;letter-spacing:-2px}.hero-sub{font-size:16px}.hero-copy{font-size:14px}.hero-visual{height:330px}.portrait{height:88%;width:68%;right:1%}.panel{padding:22px 17px;border-radius:17px}.section-head{display:block}.section-note{margin-top:10px}.service-grid,.project-grid{grid-template-columns:1fr}.tech-grid{grid-template-columns:repeat(3,1fr)}section{padding:25px 0 40px}.footer-inner{display:block}.footer-inner span{display:block;margin-top:5px}}
+
+/* TECHNOLOGY & APPLICATION LOGOS */
+
+.tech-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+}
+
+.tech {
+    min-height: 125px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 12px;
+    padding: 15px 8px;
+
+    background: #0d1b32;
+    border: 1px solid rgba(125, 177, 255, 0.18);
+    border-bottom: 5px solid #0877ed;
+    border-radius: 17px;
+
+    color: #f5f8ff;
+    font-size: 13px;
+    font-weight: 700;
+
+    transition: 0.3s ease;
+}
+
+.tech img {
+    width: 43px;
+    height: 43px;
+    object-fit: contain;
+    display: block;
+}
+
+.tech:hover {
+    transform: translateY(-6px);
+    border-color: #36baff;
+    box-shadow: 0 10px 25px rgba(0, 119, 255, 0.18);
+}
+
+.creative-tools {
+    margin-top: 35px;
+}
+
+@media (min-width: 900px) {
+    .tech-grid {
+        grid-template-columns: repeat(6, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .tech-grid {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 9px;
+    }
+
+    .tech {
+        min-height: 105px;
+        font-size: 11px;
+    }
+
+    .tech img {
+        width: 36px;
+        height: 36px;
+    }
+}
